@@ -14,10 +14,15 @@
     .box {
       background: white;
       padding: 30px;
-      width: 300px;
+      width: 320px;
       margin: auto;
       border-radius: 10px;
       box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .box:hover {
+      transform: scale(1.03);
     }
 
     a {
@@ -25,6 +30,12 @@
       margin-top: 15px;
       color: #2563eb;
       text-decoration: none;
+      font-weight: bold;
+    }
+
+    .funny {
+      margin-top: 15px;
+      color: #ef4444;
       font-weight: bold;
     }
   </style>
@@ -35,6 +46,9 @@
   <div class="box">
     <h1>ℹ️ About Page</h1>
     <p>This is a simple styled page using only HTML & CSS</p>
+
+    
+
     <a href="/index.html">← Back Home</a>
   </div>
 
